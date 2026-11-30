@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SurveyBasket.Domain/SurveyBasket.Domain.csproj" />
+    <Project Path="src/SurveyBasket.Application/SurveyBasket.Application.csproj" />
+    <Project Path="src/SurveyBasket.Infrastructure/SurveyBasket.Infrastructure.csproj" />
+    <Project Path="src/SurveyBasket.Api/SurveyBasket.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SurveyBasket.Domain.UnitTests/SurveyBasket.Domain.UnitTests.csproj" />
+    <Project Path="tests/SurveyBasket.Application.UnitTests/SurveyBasket.Application.UnitTests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,30 @@
+name: SurveyBasket CI
+
+on:
+  push:
+    branches: [ "main", "develop" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup .NET 11
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '11.0.x'
+          dotnet-quality: 'preview'
+
+      - name: Restore dependencies
+        run: dotnet restore SurveyBasket.slnx
+
+      - name: Build solution
+        run: dotnet build SurveyBasket.slnx --configuration Release --no-restore
+
+      - name: Run unit & architecture tests
+        run: dotnet test SurveyBasket.slnx --configuration Release --no-build --verbosity normal

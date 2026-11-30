@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\SurveyBasket.Domain\SurveyBasket.Domain.csproj" />
+    <ProjectReference Include="..\..\src\SurveyBasket.Application\SurveyBasket.Application.csproj" />
+    <ProjectReference Include="..\..\src\SurveyBasket.Infrastructure\SurveyBasket.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\src\SurveyBasket.Api\SurveyBasket.Api.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="coverlet.collector" />
+    <PackageReference Include="FluentAssertions" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="NetArchTest.Rules" />
+    <PackageReference Include="xunit" />
+    <PackageReference Include="xunit.runner.visualstudio" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+</Project>
